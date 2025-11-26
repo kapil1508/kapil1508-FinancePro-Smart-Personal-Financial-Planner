@@ -1,13 +1,6 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
 from math import pow
-from flask import Flask
-app = Flask(__name__)
-
-@app.route("/")
-def home():
-    return "Hello from Python!"
-
 
 def cumulative_interest(total, years):
     inc = total / years
